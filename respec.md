@@ -37,11 +37,13 @@ Research Structured Prompt Engineering Contract
 
 ## Introduction
 
-In computational biology, generative AI makes it trivial to produce working 
-code without understanding the underlying science. When researchers treat AI 
-as a vending machine for scripts, they risk generating tools that ignore 
-biological edge cases, misapply statistical assumptions, or become unreadable 
-black boxes months later.
+In bioinformatics, AI makes it trivial to produce working code without
+understanding the underlying biology or computer science. An uninformed user
+may create a program that appears to work, but doesn't actually solve the
+problem very well. However, the real crime isn't a program that behaves
+suboptimally; when a person hands imagination and creativity to generative AI,
+they have given up on being a critical thinking scientist in favor of becoming
+a copy-paste robot.
 
 A ReSPEC solves this problem by inverting the traditional coding workflow. 
 Inspired by Donald Knuth’s concept of literate programming and the structure 
@@ -50,11 +52,10 @@ rationale as the primary source code. Before any implementation occurs, the
 author must articulate *why* the tool is needed, *how* it fits into existing 
 biological literature, and *what* constitutes a scientifically valid output.
 
-By committing the initial human-authored draft to version control before AI 
-involvement, the ReSPEC preserves an auditable trail of human intent. When a 
-researcher returns to a project months later—or hands it off to a lab mate—the 
-document provides complete context without requiring anyone to reverse-engineer 
-hundreds of lines of AI-generated syntax.
+A ReSPEC isn't just a specification for how to build a piece of software. It is
+knowledge-transfer. The bioinformatics lab is often filled with transient
+members who continually reinvent the wheel. A ReSPEC enables the next scientist
+to pick up where the previous scientist left off.
 
 ## Specific Aims
 
@@ -91,15 +92,12 @@ tools, each governed by its own ReSPEC in a nested directory structure:
 
 - **Parents**: None (this document defines the root specification).
 - **Children**:
-  - `examples/complexity_filter/complexity_filter.md` — A sample ReSPEC 
-    demonstrating sequence entropy filtering.
-  - `examples/rubric.md` — Evaluation criteria for grading student-authored 
-    ReSPEC documents.
+  - `complexity_filter/complexity_filter.md` — A sample ReSPEC demonstrating
+    sequence entropy filtering.
+  - `template/template.md` — A ReSPEC template for inspiration.
 
 ## References
 
-- Buffalo, V. (2015). *Bioinformatics Data Skills: Reproducible and Robust 
-  Research with Open Source Tools*. O'Reilly Media.
 - Knuth, D. E. (1984). *Literate Programming*. The Computer Journal, 27(2), 
   97–111. https://doi.org
 - Meyer, B. (1992). *Applying "Design by Contract"*. Computer, 25(10), 40–51. 
