@@ -102,7 +102,7 @@ ReSPEC. ReSPECs that are within the same repository must refer to each other in
 both directions with relative file paths. ReSPECs may also refer to each other
 by URL (here, only the upstream needs to be linked).
 
-- `https://github.com/KorfLab/respec.md`: all files reference this
+- `https://github.com/KorfLab/respec.md`: all files reference the root
 - `complexity_filter/complexity_filter.md`: A sample ReSPEC demonstrating
   sequence entropy filtering. It references this ReSpec as `../respec.md`.
 - `another_thing`: A place-holder for a more complex project with multiple
@@ -127,7 +127,18 @@ by URL (here, only the upstream needs to be linked).
 
 ## Notes
 
+- This is a specific implementation of a more general plan to reinvent Science
+  - Science brings a fun playground for human problem-solving
+  - Engineering brings a robust formalism
+  - They ought to be married in theory and practice
 - Some kind of versioning is necessary I think
 - No authors or affiliations as yet
-- No license as yet
-
+- No license stance as yet for childeren (root is unlicensed)
+- Science is validated by a couple anonymous reviewers: it's a low standard
+  - Software is validated by thousands of users and automated tests
+  - Science validation should look like software validation
+  - ReSPEC science should be validated by the community not a journal
+    - Is there official review?
+    - Is there some kind of validation?
+    - Is there a standards body?
+    - A free-for-all can be good and bad
