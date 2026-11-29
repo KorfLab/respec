@@ -5,7 +5,7 @@
 
 ## Abstract
 
-- **Vision**: [One clear sentence describing the human intent: what biological 
+- **Vision**: [One clear sentence describing the human intent: what biological
   problem this tool solves and what it transforms.]
 - **Inputs**: [File formats, data types, and biological provenance expected.]
 - **Outputs**: [Exact output format, summary metrics, or filtered records produced.]
@@ -13,23 +13,23 @@
 
 ## Introduction
 
-[Paragraph 1: Describe the biological setting, background, and significance of 
-this project. Explain WHY this tool is needed and HOW it fits into existing 
-biological workflows. Cite foundational papers or existing tools using 
+[Paragraph 1: Describe the biological setting, background, and significance of
+this project. Explain WHY this tool is needed and HOW it fits into existing
+biological workflows. Cite foundational papers or existing tools using
 (Author, Year) format and list them in References below. Do not use subheadings.]
 
-[Paragraph 2: Discuss existing methods or tools, their biological assumptions 
+[Paragraph 2: Discuss existing methods or tools, their biological assumptions
 or limitations, and how this tool addresses a specific analytical gap.]
 
 ## Aims
 
-[Briefly state the core transformation from input to output. Keep this section 
-conceptually simple (1–3 pages) using concrete, hand-verifiable biological 
+[Briefly state the core transformation from input to output. Keep this section
+conceptually simple (1–3 pages) using concrete, hand-verifiable biological
 examples as operational truths.]
 
 ### Aim 1: Input Specifications & Biological Assumptions
 - **Format & Provenance**: [Define valid input schemas, headers, and units.]
-- **Boundary Conditions**: [Specify how edge cases are handled—e.g., ambiguous 
+- **Boundary Conditions**: [Specify how edge cases are handled—e.g., ambiguous
   bases (`N`), missing values (`NA`), empty files, or sequence length limits.]
 
 ### Aim 2: Operational Truths (Input-Output Examples)
@@ -42,7 +42,7 @@ examples as operational truths.]
     ```<format>
     [Exact expected output]
     ```
-  - **Rationale**: [Show the hand-calculated math or biological logic proving 
+  - **Rationale**: [Show the hand-calculated math or biological logic proving
     why this output is correct.]
 - **Example 2 — Biological Edge Case**: [Briefly state what biological trap or edge case this tests.]
   - **Input**:
@@ -57,15 +57,14 @@ examples as operational truths.]
 
 ### Aim 3: Execution & Environment Constraints
 - **Invocation**: [Example command showing flags, positional arguments, or pipes.]
-- **Dependencies**: [Specify allowed languages, standard libraries, or external 
+- **Dependencies**: [Specify allowed languages, standard libraries, or external
   packages—or leave open if language-agnostic.]
 
-## Hierarchy
+## Related Works
 
-- **Parents**: None [or link to parent ReSPEC path]
-- **Children**: None [or list child ReSPEC paths]
+- https://gihtub.com/KorfLab/respec.md
 
 ## References
 
-- Author, A. B. (Year). *Title of paper or tool*. Journal Name, Volume(Issue), 
+- Author, A. B. (Year). *Title of paper or tool*. Journal Name, Volume(Issue),
   Pages. https://doi.org...
