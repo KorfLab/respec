@@ -89,11 +89,9 @@ truths through concrete input-output pairs and explicit biological constraints:
   (e.g., a low-complexity repeat sequence or a malformed header) that tests
   the scientific logic of the tool.
 
-### Aim 3: Constrain Implementation & Environment
+### Aim 3: Specify the Interface
 
-- Define non-functional requirements such as command-line interface (CLI)
-  flags, target programming language (e.g., Python 3.11+ using only the
-  standard library or Biopython), and performance expectations.
+- Generally *nix CLI with an example usage statement.
 
 ## Related Works
 
@@ -125,6 +123,24 @@ by URL (here, only the upstream needs to be linked).
   T. K. (2017). *Good enough practices in scientific computing*. PLOS
   Computational Biology, 13(6), e1005510.
   https://doi.org
+
+## Implementation Manifest
+
+There are many LLMs to choose from and each one may change from time to time.
+How an LLM interacts with a specific programming language is also variable. For
+these reasons, each time you build an implementation from a ReSPEC, the
+underlying code may be a little or very different. While the resulting programs
+_should_ work equivalently regardless of implementation details, the ReSPEC
+must be tested in more than one implementation to ensure that the ReSPEC is
+robust. This is sort of like a cross-compilation check.
+
+There should be some kind of log for each implementation
+
+- Author
+- Date
+- LLM
+- Language
+
 
 ## Notes
 
@@ -161,3 +177,10 @@ implementation spec _must_ read the respec, but it must not read the other
 implementations. That would be cheating. Each implementation should arrive at
 equivalent answers. If they don't. then the respec must change. Not sure how to
 craft this yet.
+
+Just because a ReSPEC is written in natural language, it doesn't mean that one
+can be a novice programmer. Concepts such as libraries and objects are critical
+for reuse. How to specify that a project is designed to have multiple
+components from the start? Or to build something small and then later realize
+that you want to use its components elsewhere. Both top-down and bottom-up
+should be possible.
