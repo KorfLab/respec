@@ -53,19 +53,20 @@ author must articulate _why_ the tool is needed, _how_ it fits into existing
 biological literature, and _what_ constitutes a scientifically valid output.
 
 A ReSPEC isn't just a recipe for how to build a piece of scientific software.
-It is knowledge-transfer. Academic science is often filled with transient
-members who are forced to continually reinvent the wheel because the previous
-person is no longer around to train them. A ReSPEC offers a formal way for the
-next scientist to pick up where the previous scientist left off. A ReSPEC is
-not just the theoretical foundation, but an executable document that leads to a
-verifiable implementation.
+It is knowledge-transfer. Academic science is often conducted by transient
+members (e.g. graduate students) who are forced to continually reinvent the
+wheel because the previous person (e.g. postdoc) is no longer around. A ReSPEC
+offers a formal way for the next scientist to pick up where the previous
+scientist left off. A ReSPEC is not just the theoretical foundation, but an
+executable document that leads to a verifiable implementation.
 
-Scientists are used to reading papers with that follow a standard format. They
-are also used to writing grants with Specific Aims. A ReSPEC is therefore
-mostly familiar. What may be unfamiliar, and is a foundation in software
-engineering, is that a ReSpec is designed to be modular. The underlying
+Scientists are used to reading/writing papers that follow a standardized format
+(abstract, introduction, etc). They are also used to a Specific Aims page as
+part of a grant proposal. A ReSPEC is therefore mostly familiar. What may be
+unfamiliar is that a ReSpec is designed to be modular. The underlying
 philosophy of ReSPEC is that like software, **science should be modular**.
-Further, a ReSPEC should be simple, clear, and concise.
+Further, a ReSPEC should be simple, clear, and concise. The concepts should fit
+neatly on the page and in the brain.
 
 ## Specific Aims
 
@@ -142,3 +143,21 @@ by URL (here, only the upstream needs to be linked).
     - Is there some kind of validation?
     - Is there a standards body?
     - A free-for-all can be good and bad
+- Software engineering has some annoyances too: package management
+  - Ideally, there shouldn't be package management or conflicts
+  - Broken software should be fixed, not worked around
+  - Does a ReSPEC software tree mean there is only 1 live version?
+
+A ReSPEC should be language-agnostic and AI-agnostic. However the choice of
+each has an impact on the product. For example, choosing Python might be bad
+for compute-intensive tasks. Also, one might get very different behaviors from
+different AIs. This is then an opportunity to modify the spec so that it works
+similarly with each implementation.
+
+Some kind of implementation spec is needed. This is a particular build at a
+particular time (AI is always changing). It represents a snapshot in time when
+a project was attempted and the result is some code in a directory. The
+implementation spec _must_ read the respec, but it must not read the other
+implementations. That would be cheating. Each implementation should arrive at
+equivalent answers. If they don't. then the respec must change. Not sure how to
+craft this yet.
