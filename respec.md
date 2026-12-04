@@ -9,43 +9,19 @@ Research Structured Prompt Engineering Contract
 
 ## Abstract
 
-- **Vision**: A _ReSPEC_ document captures the scientific intent, context,
-  inputs, and outputs of a scientific programming project that begins with
-  human understanding and iteratively refines with AI assistance.
+- **Vision**: To make science more like software engineering and to make
+  software engineering more like science.
 - **Format**: A ReSPEC is a plain-text Markdown file structured like a
-  scientific paper combined with a software specification:
-  - **Name**: A single-token used as a directory name (e.g. `respec`) and a
-    associated file `respec/respec.md`. The name also appears as a level 1
-    header in the document. Within the filesystem, lowercase is preferred.
-  - **Title**: A concise, one-line summary describing the tool and its intended
-    purpose. The title is positioned after the level 1 header (as shown).
-  - **Authors**: A listing of the authors and their public identifiers.
-  - **Abstract**: Bullet points summarizing the intent and defining features.
-    The first bullet point is always a **Vision** statement.
-  - **Introduction**: A narrative section establishing the scientific setting,
-    supported by citations in the **References** section.
-  - **Methods**: A list of ReSPEC dependencies. These are similar to `import`
-    statements in programming languages.
-  - **Results**: The executable core of the contract. Explains how inputs
-    are transformed into outputs using concrete examples that serve as
-    operational truths (test cases). Kept conceptually simple (1–3 pages).
-  - **Implementations**: A log of builds.
-  - **Discussion**: A narrative section that may contain informal notes from
-    the authors.
-  - **References**: Citations to foundational literature.
-- **Workflow**: A ReSPEC is drafted and refined in the following sequence:
-  1. Humans start by identifying a problem and write a **Vision** statement.
-  2. Humans draft an initial ReSPEC *without* AI and `git commit` it.
-  3. Humans refine the ReSPEC for edge cases and clarity with AI assistance.
-  4. Humans direct AI to implement the software from the ReSPEC.
-  5. Humans test the implementation against the operational truths from
-     **Results**.
-  6. Return to step 3 as many times as necessary.
+  scientific research paper combined with a software specification.
+- **Software-inspired science**: Modular document structure that demands that
+  derivative works adhere to the original work in theory and practice.
+- **Science-inspired programming**: Treat prompt engineering as an experiment
+  that requires replicates for robustness.
 
 ## Introduction
 
 AI makes it trivial to produce working code without understanding the
-underlying science. An uninformed user may create a program that appears to
+underlying science. An uninformed person may create a program that appears to
 work, but doesn't actually solve the problem very well. However, the real crime
 isn't a program that behaves suboptimally; when a person hands imagination and
 creativity to generative AI, they have given up on being a critical thinking
@@ -58,8 +34,27 @@ rationale as the primary source code. Before any implementation occurs, the
 author must articulate _why_ the tool is needed, _how_ it fits into existing
 literature, and _what_ constitutes a scientifically valid output.
 
+The ReSPEC philosophy can be stated simply:
+
+> Treat research like programming and programming like research
+
+Software engineering is highly modular. Most programs are built from components
+sourced from function libraries. While typical scientific papers build off of
+each other in theory, they do not put the re-use into direct practice. ReSPEC
+documents should be considered as modular publications where theory is directly
+connected to practice.
+
+Where ReSPEC differs from typical software engineering is treating whitebox
+development as if it is blackbox. Scientists are used to not knowing exactly
+what happens inside a test tube. To gain confidence in their results, they
+perform multiple experiments. LLMs are dynamic entities that do not always
+provide the same result. One should treat a ReSPEC implementation as a single
+experiment. In other words, it should be repeated to determine if the behavior
+is consistent. Ideally, multiple AIs working in multiple programming languages
+have identical behaviors (there are situations where this is impossible).
+
 A ReSPEC isn't just a recipe for how to build a piece of software. It is
-knowledge-transfer. Academic software development is often conducted by
+knowledge transfer. Academic software development is often conducted by
 transient members (e.g. graduate students) who are forced to continually
 reinvent the wheel because the previous person (e.g. postdoc) is no longer
 around. A ReSPEC offers a formal way for the next scientist to pick up where
@@ -67,24 +62,13 @@ the previous scientist left off. A ReSPEC is not just the theoretical
 foundation, but an executable document that leads to a verifiable
 implementation.
 
-Scientists are used to reading/writing papers that follow a standardized format
-(abstract, introduction, etc). They are also used to a Specific Aims page as
-part of a grant proposal. A ReSPEC is therefore mostly familiar. What may be
-unfamiliar is that a ReSpec is designed to be modular. The underlying
-philosophy of ReSPEC is that like software, **science should be modular**.
-Further, a ReSPEC should be simple, clear, and concise. The concepts should fit
-neatly on the page and in the brain.
-
-"Programming like a scientist": N > 1
-"Doing Science like a programmer": libraries, modularity, automated checking
-
-## Methods
+## Imports
 
 Complex software should not live inside a single monolithic ReSPEC. Instead,
 large projects are composed of smaller modules, each governed by its own
 ReSPEC. ReSPECs that are within the same repository must refer to each other in
 both directions with relative file paths. ReSPECs may also refer to each other
-by URL (here, only the upstream needs to be linked).
+by URL (here, only the upstream dependencies need to be stated).
 
 - `https://github.com/KorfLab/respec.md`: all files reference the root
 - `complexity_filter/complexity_filter.md`: A sample ReSPEC demonstrating
@@ -97,11 +81,32 @@ by URL (here, only the upstream needs to be linked).
 
 - `examples/something`
 
-## Results
+## Specific Aims
+
+  - **Name**: The name of a directory and file (e.g. `respec/respec.md`).
+  - **Title**: A concise, one-line summary describing the tool.
+  - **Authors**: A listing of the authors and their public identifiers.
+  - **Abstract**: Bullet points summarizing the intent and defining features.
+    The first bullet point is always a **Vision** statement.
+  - **Introduction**: A narrative section establishing the scientific setting.
+  - **Imports**: A list of ReSPEC dependencies.
+  - **Specific Aims**: The executable core of the contract. Explains how inputs
+    are transformed into outputs using concrete examples (operational truths).
+  - **Implementations**: A log of builds.
+  - **Discussion**: A narrative section that is mostly forward thinking.
+  - **References**: Citations to foundational literature.
+- **Workflow**: A ReSPEC is drafted and refined in the following sequence:
+  1. Humans start by identifying a problem and write a **Vision** statement.
+  2. Humans draft an initial ReSPEC *without* AI and `git commit` it.
+  3. Humans refine the ReSPEC for edge cases and clarity with AI assistance.
+  4. Humans direct AI to implement the software from the ReSPEC.
+  5. Humans test the implementation against the operational truths.
+  6. Return to step 3 as many times as necessary.
+
+
 
 To construct a valid ReSPEC, every document must specify its operational truths
-through concrete input-output pairs and explicit constraints. The results
-section is like a Specific Aims page.
+through concrete input-output pairs and explicit constraints.
 
 ### Aim 1: Define Biological Inputs and Assumptions
 
@@ -135,7 +140,7 @@ robust. This is sort of like a cross-compilation check.
 
 There should be some kind of log for each implementation
 
-- Author
+- Authors
 - Date
 - LLM
 - Language
