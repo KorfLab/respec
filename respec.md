@@ -21,41 +21,44 @@ Research Structured Prompt Engineering Contract
 ## Introduction
 
 AI makes it trivial to produce working code without understanding the
-underlying science. An uninformed researcher may create a program that appears
-to work, but doesn't actually solve the problem very well. However, the real
-crime isn't a program that behaves suboptimally; when a person hands
-imagination and creativity to generative AI, they have given up on being a
-critical thinking scientist/engineer in favor of becoming a copy-paste robot.
+underlying science. An uninformed researcher/developer may create a program
+that appears to work, but doesn't actually solve the problem very well.
+However, the crime isn't a program that behaves suboptimally; when a person
+hands imagination and creativity to generative AI, they have given up on being
+a critical thinking scientist/engineer in favor of becoming a copy-paste robot.
 
 A ReSPEC solves this problem by inverting the traditional coding workflow.
 Inspired by Donald Knuth’s concept of literate programming and the structure of
 scientific papers, a ReSPEC treats the human-readable scientific rationale as
 the primary source code. Before any implementation occurs, the author must
-articulate _why_ the tool is needed, _how_ it fits into existing literature,
-and _what_ constitutes a scientifically valid output.
+articulate _why_ the tool is needed, _how_ it fits into the ecosystem, and
+_what_ constitutes a scientifically valid output.
 
 The ReSPEC philosophy can be stated simply:
 
-> Treat research like programming and programming like research
+> Conduct research like programming and programming like research.
 
-Software engineering is highly modular. Most programs are built from components
-sourced from function libraries. While typical scientific papers build off of
-each other in theory, they do not put the re-use into direct practice. ReSPEC
-documents should be considered as modular publications where theory is directly
-connected to practice.
+Software engineering is highly modular; most programs are built from components
+that come from libraries written by other people. While typical scientific
+papers build off of each other in theory, through their references sections,
+the connections have an "air gap" rather than the direct re-use seen in
+software engineering. ReSPEC documents are modular scientific publications
+where both the science and the programming are modular and hard-wired.
 
-Where ReSPEC differs from typical software engineering is treating whitebox
-development as if it is blackbox. Scientists are used to not knowing exactly
+Where ReSPEC differs from typical software engineering practices is that
+developers pretend that the source code is a black box. Of course, they can
+examine the code, but the philosophy is to drive development from input-output
+specifications in a language-agnostic manner. Scientists don't know exactly
 what happens inside a test tube. To gain confidence in their interpretations,
-they perform multiple experiments. LLMs are dynamic entities that do not always
-provide the same result. One should treat a ReSPEC implementation as a single
-experiment. In other words, it should be repeated to determine if the behavior
-is consistent. Ideally, multiple AIs working in multiple programming languages
-have identical behaviors (there are situations where this is impossible).
+they perform multiple experiments. Similarly, software engineers should treat a
+build (i.e. an instance of using and LLM to build the software in some
+language) as an _experiment_ that must be validated by _replication_. If
+multiple builds have identical-enough results, then the ReSPEC is robust. If
+not, it must be refined until it is.
 
-A ReSPEC isn't just an executable document for software development. It is also
-knowledge transfer. Academic software development is often conducted by
-transient members who are forced to continually "reinvent the wheel" because
+A ReSPEC isn't just an executable document for rational software development,
+it is also knowledge transfer. Academic software development is often conducted
+by transient members who are forced to continually "reinvent the wheel" because
 the previous researcher is no longer around. A ReSPEC offers a formal way for
 the next scientist/engineer to simultaneously educate themselves on the
 background of the project and to build derivative works that directly fit into
@@ -81,7 +84,15 @@ by URL (here, the upstream dependencies are mandatory but not downstream).
 
 ## Specific Aims
 
-### Aim 1: Create a ReSPEC following the standardized structure
+### Aim 1: Educate yourself in basic science and software engineering
+
+Neither science nor software engineering were founded on laziness.
+
+Scientific concepts are critical: N > 1, experimental design,
+
+Software engineering: file systems, libraries
+
+### Aim 2: Create a ReSPEC following the standardized structure
 
 - **Name**: Labels both the directory and file (e.g. `respec/respec.md`)
 - **Title**: Provides a concise, one-line description
@@ -94,7 +105,7 @@ by URL (here, the upstream dependencies are mandatory but not downstream).
 - **Discussion**: A narrative section that is mostly forward thinking
 - **References**: Citations to foundational literature
 
-### Aim 2: Follow the ReSPEC workflow
+### Aim 3: Follow the ReSPEC workflow
 
 1. Humans start by creating an initial ReSPEC _without_ AI help
 2. Humans refine the ReSPEC for edge cases and clarity with AI assistance
@@ -102,7 +113,7 @@ by URL (here, the upstream dependencies are mandatory but not downstream).
 4. Humans test the implementation against the operational truths (examples)
 5. Return to step 2 as many times as necessary
 
-### Aim 3: Iteratively improve the ReSPEC with focus on input-output examples
+### Aim 4: Iteratively improve the ReSPEC with focus on input-output examples
 
 The input-output examples are critical because they are the operational truths
 and the guardrails. They are effectively the source code of the project.
@@ -152,6 +163,12 @@ programming language. Those details are here.
   - Broken software should be fixed, not worked around
   - Does a ReSPEC software tree mean there is only 1 live version?
 
+The point of this isn't to make good stuff, but to make perfect stuff
+
+Humans-first philosophy, maybe need to state groups
+
+Lets be more serious about this. AI gives us the ability to be more rigorous
+
 A ReSPEC should be language-agnostic and AI-agnostic.
 
 Just because a ReSPEC is written in natural language, it doesn't mean that one
@@ -165,6 +182,16 @@ There should be a lightweight version of a ReSPEC. There has always been a
 place for throwaway software whose purpose is to explore a problem a little
 bit. It should still have several features of a ReSPEC as a stepping stone.
 Maybe it's an elog (explorer's log) or scientific journal?
+
+### qspec
+
+The related, light-weight version of a ReSPEC is the qspec (all lowercase).
+
+- Quest (the inital ask by the PI)
+- Statement (of intent, to be framed by student)
+- Plan (of action, to be refined with help)
+- Execution (iterative prompting steps)
+- Conclusion (what happened)
 
 
 ## References
