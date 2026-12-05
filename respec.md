@@ -9,14 +9,10 @@ Research Structured Prompt Engineering Contract
 
 ## Abstract
 
-- **Vision**: To make science more like software engineering and to make
-  software engineering more like science.
-- **Format**: A ReSPEC is a plain-text Markdown file structured like a
-  scientific research paper combined with a software specification.
-- **Software-inspired science**: Modular document structure that demands that
-  derivative works adhere to the original work both in theory and practice.
-- **Science-inspired programming**: Treat prompt engineering as an experiment
-  that requires replication for robustness.
+- **Vision**: Conduct science like programming and programming like science
+- **Format**: A research paper and software specification in Markdown
+- **Software-inspired science**: Scientific publications should be modular
+- **Science-inspired programming**: Prompt engineering should be an experiment
 
 ## Introduction
 
@@ -36,7 +32,7 @@ _what_ constitutes a scientifically valid output.
 
 The ReSPEC philosophy can be stated simply:
 
-> Conduct research like programming and programming like research.
+> Conduct science like programming and programming like science.
 
 Software engineering is highly modular; most programs are built from components
 that come from libraries written by other people. While typical scientific
@@ -51,7 +47,7 @@ examine the code, but the philosophy is to drive development from input-output
 specifications in a language-agnostic manner. Scientists don't know exactly
 what happens inside a test tube. To gain confidence in their interpretations,
 they perform multiple experiments. Similarly, software engineers should treat a
-build (i.e. an instance of using and LLM to build the software in some
+build (i.e. an instance of using and LLM to write the software in some
 language) as an _experiment_ that must be validated by _replication_. If
 multiple builds have identical-enough results, then the ReSPEC is robust. If
 not, it must be refined until it is.
@@ -86,9 +82,12 @@ by URL (here, the upstream dependencies are mandatory but not downstream).
 
 ### Aim 1: Educate yourself in basic science and software engineering
 
-Neither science nor software engineering were founded on laziness.
+Neither science nor software engineering were founded on laziness. Before you
+start writing ReSPEC documents, you need to have some basic education in
+scientific and software engineering concepts and practices.
 
-Scientific concepts are critical: N > 1, experimental design,
+Scientific concepts are critical: N > 1, experimental design, randomness,
+expectation
 
 Software engineering: file systems, libraries
 
